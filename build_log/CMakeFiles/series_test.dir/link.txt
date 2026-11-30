@@ -1,0 +1,1 @@
+/usr/bin/c++  -std=c++14 -w -O0 -O3 -DNDEBUG -rdynamic CMakeFiles/series_test.dir/src/experiments/series_test.cpp.o -o series_test  libma_navigation_lib.a external/tinyxml2/libtinyxml2.a 

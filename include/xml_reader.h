@@ -5,6 +5,7 @@
 #include "reader.h"
 #include "const.h"
 #include "agent.h"
+#include "rvo_agent.h"
 #import "orca_agent.h"
 #import "orca_diff_drive_agent.h"
 #include "thetastar.h"

@@ -41,6 +41,7 @@ SET(MA_NAV_LIB_SOURCES
         ${PROJECT_SOURCE_DIR}/src/environment_options.cpp
         ${PROJECT_SOURCE_DIR}/src/direct_planner.cpp
         ${PROJECT_SOURCE_DIR}/src/orca_agent.cpp
+        ${PROJECT_SOURCE_DIR}/src/rvo_agent.cpp        
         ${PROJECT_SOURCE_DIR}/src/orca_diff_drive_agent.cpp
         ${PROJECT_SOURCE_DIR}/src/agent_pnr.cpp
         ${PROJECT_SOURCE_DIR}/src/sub_map.cpp

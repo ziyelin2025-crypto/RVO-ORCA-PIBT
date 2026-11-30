@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+    <agents number="20" type="rvo">
+        <default_parameters size="0.3" movespeed="1.0" agentsmaxnum="10" timeboundary="5.4" sightradius="3.0" timeboundaryobst="33"/>
+        <agent id="0" start.xr="22.2067" start.yr="12.1548" goal.xr="2.0000" goal.yr="12.0000"/>
+        <agent id="1" start.xr="21.4629" start.yr="14.9455" goal.xr="2.4894" goal.yr="8.9098"/>
+        <agent id="2" start.xr="20.0969" start.yr="17.8208" goal.xr="3.9098" goal.yr="6.1221"/>
+        <agent id="3" start.xr="18.0481" start.yr="19.9722" goal.xr="6.1221" goal.yr="3.9098"/>
+        <agent id="4" start.xr="15.0761" start.yr="21.5606" goal.xr="8.9098" goal.yr="2.4894"/>
+        <agent id="5" start.xr="12.2449" start.yr="22.0028" goal.xr="12.0000" goal.yr="2.0000"/>
+        <agent id="6" start.xr="8.7789" start.yr="21.6640" goal.xr="15.0902" goal.yr="2.4894"/>
+        <agent id="7" start.xr="6.1932" start.yr="19.9405" goal.xr="17.8779" goal.yr="3.9098"/>
+        <agent id="8" start.xr="4.1557" start.yr="18.1675" goal.xr="20.0902" goal.yr="6.1221"/>
+        <agent id="9" start.xr="2.6756" start.yr="15.3315" goal.xr="21.5106" goal.yr="8.9098"/>
+        <agent id="10" start.xr="1.8861" start.yr="12.1379" goal.xr="22.0000" goal.yr="12.0000"/>
+        <agent id="11" start.xr="2.7287" start.yr="9.0202" goal.xr="21.5106" goal.yr="15.0902"/>
+        <agent id="12" start.xr="3.8931" start.yr="5.8826" goal.xr="20.0902" goal.yr="17.8779"/>
+        <agent id="13" start.xr="6.0827" start.yr="3.9764" goal.xr="17.8779" goal.yr="20.0902"/>
+        <agent id="14" start.xr="9.1576" start.yr="2.7694" goal.xr="15.0902" goal.yr="21.5106"/>
+        <agent id="15" start.xr="11.9862" start.yr="2.2192" goal.xr="12.0000" goal.yr="22.0000"/>
+        <agent id="16" start.xr="14.9465" start.yr="2.6725" goal.xr="8.9098" goal.yr="21.5106"/>
+        <agent id="17" start.xr="17.9071" start.yr="3.6183" goal.xr="6.1221" goal.yr="20.0902"/>
+        <agent id="18" start.xr="20.2220" start.yr="6.0614" goal.xr="3.9098" goal.yr="17.8779"/>
+        <agent id="19" start.xr="21.7055" start.yr="9.0107" goal.xr="2.4894" goal.yr="15.0902"/>
+    </agents>
+    <obstacles number="1">
+        <obstacle>
+            <vertex xr="0" yr="0"/>
+            <vertex xr="0" yr="24"/>
+            <vertex xr="24" yr="24"/>
+            <vertex xr="24" yr="0"/>
+        </obstacle>
+    </obstacles>
+    <map>
+        <width>24</width>
+        <height>24</height>
+        <cellsize>1</cellsize>
+        <grid>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+        </grid>
+    </map>
+    <algorithm>
+        <searchtype>direct</searchtype>
+        <breakingties>0</breakingties>
+        <allowsqueeze>false</allowsqueeze>
+        <cutcorners>false</cutcorners>
+        <hweight>1</hweight>
+        <timestep>0.1</timestep>
+        <delta>0.1</delta>
+    </algorithm>
+</root>
