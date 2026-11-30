@@ -16,7 +16,7 @@ rvo_agent::rvo_agent(const int &id, const Point &start, const Point &goal, const
 					 const environment_options &options, AgentParam param)
 		: orca_agent(id, start, goal, map, options, param),
 		  numSamples(250),
-		  penaltyWeight(3.0f),   // w：Circle 场景试过 1、3、10，3 的碰撞最少；以后做参数实验
+		  penaltyWeight(7.5f),   // w：Circle 场景试过 1、3、10，3 的碰撞最少；以后做参数实验
 		  rng(static_cast<unsigned int>(id)) {}   // 用 agent 编号做种子：可复现，且每个 agent 的随机序列不同
 
 
@@ -73,7 +73,19 @@ void rvo_agent::ComputeNewVelocity() {
 			}
 			tc = std::min(tc, TimeToCollision(relPos, relVel, R));
 		}
-		// TODO（下一块）：静态障碍的碰撞时间 TimeToCollisionObstacle
+		// 静态障碍：障碍不会动、也不会“互惠地”让一半，所以用 v' 本身（普通的速度障碍 VO，不是 RVO）。
+		// 论文里 RVO_i = (其他 agent 的 RVO 的并集) ∪ (静态障碍的 VO 的并集)，就是这个意思。
+		for (const auto &obst : NeighboursObst) {
+			const Point &a = obst.second.left;
+			const Point &b = obst.second.right;
+			float r = myRadius;
+			// 和 agent 一样：已经进入安全余量区域时，临时把半径缩到略小于当前距离，让 agent 能退出来
+			float dist = std::sqrt(obst.first);   // NeighboursObst 里存的是到线段的平方距离
+			if (dist < r) {
+				r = std::max(dist * 0.99f, param.radius);
+			}
+			tc = std::min(tc, TimeToCollisionSegment(position, candidate, r, a, b));
+		}
 		return tc;
 	};
 
@@ -181,7 +193,55 @@ float rvo_agent::TimeToCollision(const Point &relPos, const Vector &relVel, floa
 }
 
 
-float rvo_agent::TimeToCollisionObstacle(const Vector &vel, const ObstacleSegment &segment) const {
-	// TODO（第 4 步）
-	return std::numeric_limits<float>::infinity();
+float rvo_agent::TimeToCollisionSegment(const Point &pos, const Vector &vel, float radius,
+										  const Point &a, const Point &b) {
+	// 圆盘碰到线段，只有两种方式：
+	//   (1) 碰到线段的“中间部分”：圆盘边缘贴上线段所在的直线，而且接触点落在 a 和 b 之间
+	//   (2) 碰到线段的“端点” a 或 b：等价于圆盘撞上一个半径为 0 的点，直接复用 TimeToCollision
+	// 答案是这几种情况里最早的那个时间。
+	const float INF = std::numeric_limits<float>::infinity();
+
+	Vector seg = b - a;
+	float segLenSq = seg.SquaredEuclideanNorm();
+
+	// --- 先处理“已经重叠”：圆心到线段的最近距离 < radius ---
+	float s = (segLenSq < CN_EPS) ? 0.0f : (pos - a).ScalarProduct(seg) / segLenSq;
+	s = std::max(0.0f, std::min(1.0f, s));
+	Point closest = a + seg * s;              // 线段上离圆心最近的点
+	Vector toClosest = closest - pos;
+	if (toClosest.SquaredEuclideanNorm() < radius * radius) {
+		return (vel.ScalarProduct(toClosest) > 0.0f) ? 0.0f : INF;   // 还在往里走 = 0；往外走 = ∞
+	}
+
+	float tc = INF;
+
+	// --- (1) 碰到中间部分 ---
+	if (segLenSq >= CN_EPS) {
+		float segLen = std::sqrt(segLenSq);
+		Vector dir = seg / segLen;                         // 线段方向（单位向量）
+		Vector normal(-dir.Y(), dir.X());                  // 法向量（单位向量）
+		float d0 = (pos - a).ScalarProduct(normal);        // 圆心到直线的有符号距离
+		float vn = vel.ScalarProduct(normal);              // 速度在法向上的分量
+		// 圆心在直线的哪一侧，就要朝反方向移动才会靠近直线
+		float t = INF;
+		if (d0 > 0.0f && vn < 0.0f) {
+			t = (d0 - radius) / (-vn);                      // 有符号距离从 d0 减到 radius
+		} else if (d0 < 0.0f && vn > 0.0f) {
+			t = (-d0 - radius) / vn;                        // 有符号距离从 d0 增到 -radius
+		}
+		if (t < INF) {
+			// 接触时圆心的位置，投影到线段上，看接触点是否在 a、b 之间
+			Point contactCenter = pos + vel * t;
+			float proj = (contactCenter - a).ScalarProduct(dir);
+			if (proj >= 0.0f && proj <= segLen) {
+				tc = std::min(tc, t);
+			}
+		}
+	}
+
+	// --- (2) 碰到端点：端点不动，相对速度就是 vel，“半径之和”就是圆盘自己的半径 ---
+	tc = std::min(tc, TimeToCollision(a - pos, vel, radius));
+	tc = std::min(tc, TimeToCollision(b - pos, vel, radius));
+
+	return tc;
 }
