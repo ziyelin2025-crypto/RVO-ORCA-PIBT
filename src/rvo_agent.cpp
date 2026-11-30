@@ -9,7 +9,7 @@
 // 构造、拷贝、析构、克隆
 // ---------------------------------------------------------------------------
 
-rvo_agent::rvo_agent() : orca_agent(), numSamples(250), penaltyWeight(3.0f), rng(0) {}
+rvo_agent::rvo_agent() : orca_agent(), numSamples(250), penaltyWeight(7.5f), rng(0) {}
 
 
 rvo_agent::rvo_agent(const int &id, const Point &start, const Point &goal, const Map &map,

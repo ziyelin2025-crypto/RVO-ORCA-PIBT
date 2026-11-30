@@ -205,6 +205,21 @@ def draw_static(ax, scene, show_grid):
     ax.set_yticks([])
 
 
+def colors_by_start_angle(scene):
+    """按起点相对地图中心的方位角上色（色相环），和 RVO 论文的配图一样：
+    - Circle：沿着圆一圈渐变成彩虹色，正对面的 agent 颜色互补
+    - Narrow passage：同一个角落出发的 agent 方位角接近，颜色相近；四个角落四种色调
+    颜色只由起点决定，所以同一个场景每次画出来都一样。"""
+    cx = scene.width * scene.cellsize / 2
+    cy = scene.height * scene.cellsize / 2
+    colors = []
+    for tr in scene.tracks:
+        x, y = tr.pos[0]
+        hue = (np.arctan2(y - cy, x - cx) / (2 * np.pi)) % 1.0
+        colors.append(matplotlib.colors.hsv_to_rgb((hue, 0.85, 0.9)))
+    return colors
+
+
 def build(scene, args):
     n = scene.n_steps
     for tr in scene.tracks:
@@ -212,8 +227,7 @@ def build(scene, args):
         tr.waypoint = pad_to(tr.waypoint, n)
         tr.extras = {k: pad_to(v, n) for k, v in tr.extras.items()}
 
-    cmap = matplotlib.colormaps["tab20"]
-    colors = [cmap(i % 20) for i in range(len(scene.tracks))]
+    colors = colors_by_start_angle(scene)
 
     fig, ax = plt.subplots(figsize=(args.size, args.size))
     draw_static(ax, scene, args.grid)
