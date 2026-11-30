@@ -14,8 +14,10 @@
 
 int main(int argc, char *argv[]) {
 
-	if (argc != 3) {
+	// 用法：single_test <task.xml> <agent 数> [最大步数，默认 STEP_MAX]
+	if (argc != 3 && argc != 4) {
 		std::cout << "Error! Invalid number of arguments.\n";
+		std::cout << "Usage: single_test <task.xml> <num_agents> [max_steps]\n";
 		return -1;
 	}
 
@@ -34,7 +36,12 @@ int main(int argc, char *argv[]) {
 	}
 
 
-	Mission task = Mission(taskfile, num, STEP_MAX, IS_TIME_BOUNDED, TIME_MAX, STOP_BY_SPEED);
+	unsigned int maxSteps = STEP_MAX;
+	if (argc == 4) {
+		maxSteps = static_cast<unsigned int>(stoi(string(argv[3])));
+	}
+
+	Mission task = Mission(taskfile, num, maxSteps, IS_TIME_BOUNDED, TIME_MAX, STOP_BY_SPEED);
 	if (task.ReadTask()) {
 		auto summary = task.StartMission();
 		auto full_summary = summary.getFullSummary();
