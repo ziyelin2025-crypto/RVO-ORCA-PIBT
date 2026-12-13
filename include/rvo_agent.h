@@ -1,4 +1,5 @@
 #include "orca_agent.h"
+#include "velocity_obstacles.h"
 
 #include <random>
 
@@ -12,7 +13,7 @@
  *   - UpdatePrefVelocity()：从全局路径（direct / Theta*）得到 preferred velocity
  *   - ApplyNewVelocity()  ：把算好的 newV 设为当前速度 currV
  * 只重写 ComputeNewVelocity()：用 RVO 的“采样 + penalty”方法选新速度，
- * 代替 ORCA 的线性规划。
+ * 代替 ORCA 的线性规划。具体的数学计算在 velocity_obstacles.h 里。
  */
 class rvo_agent : public orca_agent {
 
@@ -30,18 +31,22 @@ class rvo_agent : public orca_agent {
 
 		void ComputeNewVelocity() override;
 
-		// 碰撞时间：两个圆盘，相对位置 relPos = 对方位置 - 自己位置，
-		// 相对速度 relVel = 自己速度 - 对方速度，combinedRadius = 两个半径之和。
-		// 返回多少秒后会碰上；永远碰不上返回无穷大；已经重叠返回 0。
-		// 写成 static：不依赖任何 agent 的状态，是一个纯数学函数，方便单独测试。
-		static float TimeToCollision(const Point &relPos, const Vector &relVel, float combinedRadius);
+	protected:
+		// 下面这些是 protected：子类 pibt_rvo_agent 也要用。
 
-		// 碰撞时间：圆盘（圆心 pos、半径 radius）以速度 vel 移动，多少秒后碰到线段 a-b（静态障碍的一条边）。
-		// 返回值的约定和上面一样：碰不上 = 无穷大；已经重叠且还在靠近 = 0；已经重叠但正在离开 = 无穷大。
-		static float TimeToCollisionSegment(const Point &pos, const Vector &vel, float radius,
-											const Point &a, const Point &b);
+		// 把一个邻居 agent 变成约束。share = 我承担的避让份额 α；otherVel = 对方的速度（旧速度或新速度）。
+		// 已经进入对方安全余量区域时，会把半径临时缩到略小于当前距离（见 .cpp 里的说明）。
+		vo::AgentConstraint MakeAgentConstraint(const Agent &other, float share, const Vector &otherVel) const;
 
-	private:
+		// 所有静态障碍边的约束（永远是 VO）。
+		std::vector<vo::ObstacleConstraint> MakeObstacleConstraints() const;
+
+		// 时间范围：和 ORCA 一样，agent 用 timeboundary，障碍用 timeboundaryobst（都可以在 XML 里设）。
+		void SetHorizons(vo::Constraints &c) const;
+
+		// 本步的候选速度（v_pref + numSamples 个随机采样）。
+		std::vector<Velocity> SampleCandidates();
+
 		// 统计当前时刻和邻居 agent、静态障碍的碰撞（用真实半径）。
 		// 原代码把碰撞统计写在 orca_agent::ComputeNewVelocity 里面，我们重写了这个函数，
 		// 所以必须自己统计，否则 summary 里的 collisions 永远是 0。
