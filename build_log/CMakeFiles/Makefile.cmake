@@ -62,6 +62,7 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/ma_navigation_lib.dir/DependInfo.cmake"
   "CMakeFiles/single_test.dir/DependInfo.cmake"
   "CMakeFiles/series_test.dir/DependInfo.cmake"
+  "CMakeFiles/test_velocity_obstacles.dir/DependInfo.cmake"
   "external/tinyxml2/CMakeFiles/Experimental.dir/DependInfo.cmake"
   "external/tinyxml2/CMakeFiles/Nightly.dir/DependInfo.cmake"
   "external/tinyxml2/CMakeFiles/Continuous.dir/DependInfo.cmake"

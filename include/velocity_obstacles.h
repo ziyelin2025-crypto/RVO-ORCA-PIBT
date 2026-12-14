@@ -83,10 +83,19 @@ namespace vo {
 	Velocity MinPenaltyVelocity(const Point &myPos, const Velocity &prefV, const std::vector<Velocity> &candidates,
 								const Constraints &c, float penaltyWeight);
 
-	// 选离 v_pref 最近的“自由”速度（在时间范围内不会撞上任何约束）。
-	// 一个自由速度都没有（可行速度集被完全覆盖）时返回 false，对应伪代码里的 NONE。
+	// 选离 v_pref 最近的“自由”速度（采样版：只在给定的候选里找）。
+	// 一个自由速度都没有时返回 false。
 	bool ClosestFreeVelocity(const Point &myPos, const Velocity &prefV, const std::vector<Velocity> &candidates,
 							 const Constraints &c, Velocity &result);
+
+	// 选离 v_pref 最近的“自由”速度（精确版，不采样）。可行速度集是圆环 vMin <= |v| <= vMax。
+	// 自由区域 = 圆环 − 所有速度障碍（截断的锥）。离 v_pref 最近的自由点只可能是：
+	//   (1) v_pref 本身；(2) v_pref 在某条边界上的垂足；(3) 两条边界的交点。
+	// 边界由直线（锥的两条边、障碍的平移边）和圆（截断圆弧、vMin / vMax 圆）组成。
+	// 把这些候选点全部算出来，按离 v_pref 的距离从近到远逐个检查是否自由，第一个自由的就是答案。
+	// 一个都不自由（可行速度集被完全覆盖）时返回 false，对应伪代码里的 NONE。
+	bool ClosestFreeVelocityExact(const Point &myPos, const Velocity &prefV, const Constraints &c,
+								  float vMin, float vMax, Velocity &result);
 }
 
 #endif //ORCA_VELOCITY_OBSTACLES_H

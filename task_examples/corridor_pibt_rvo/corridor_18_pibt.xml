@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+    <agents number="36" type="pibt-rvo">
+        <default_parameters size="0.3" movespeed="1.0" agentsmaxnum="50" timeboundary="5.4" sightradius="3.0" timeboundaryobst="33.0" reps="0.15"/>
+        <agent id="0" start.xr="1.6378" start.yr="1.6032" goal.xr="28.5000" goal.yr="1.5000"/>
+        <agent id="1" start.xr="28.4682" start.yr="1.4036" goal.xr="1.5000" goal.yr="1.5000"/>
+        <agent id="2" start.xr="1.5045" start.yr="3.4620" goal.xr="28.5000" goal.yr="3.5000"/>
+        <agent id="3" start.xr="28.6135" start.yr="3.4213" goal.xr="1.5000" goal.yr="3.5000"/>
+        <agent id="4" start.xr="1.4906" start.yr="5.5334" goal.xr="28.5000" goal.yr="5.5000"/>
+        <agent id="5" start.xr="28.6632" start.yr="5.5019" goal.xr="1.5000" goal.yr="5.5000"/>
+        <agent id="6" start.xr="1.4127" start.yr="7.6023" goal.xr="28.5000" goal.yr="7.5000"/>
+        <agent id="7" start.xr="28.5473" start.yr="7.4002" goal.xr="1.5000" goal.yr="7.5000"/>
+        <agent id="8" start.xr="1.6639" start.yr="9.6931" goal.xr="28.5000" goal.yr="9.5000"/>
+        <agent id="9" start.xr="28.6241" start.yr="9.6609" goal.xr="1.5000" goal.yr="9.5000"/>
+        <agent id="10" start.xr="3.4241" start.yr="1.5919" goal.xr="26.5000" goal.yr="1.5000"/>
+        <agent id="11" start.xr="26.6595" start.yr="1.5736" goal.xr="3.5000" goal.yr="1.5000"/>
+        <agent id="12" start.xr="3.4889" start.yr="3.3403" goal.xr="26.5000" goal.yr="3.5000"/>
+        <agent id="13" start.xr="26.4737" start.yr="3.5444" goal.xr="3.5000" goal.yr="3.5000"/>
+        <agent id="14" start.xr="3.6652" start.yr="5.6866" goal.xr="26.5000" goal.yr="5.5000"/>
+        <agent id="15" start.xr="26.4908" start.yr="5.6461" goal.xr="3.5000" goal.yr="5.5000"/>
+        <agent id="16" start.xr="3.4042" start.yr="7.6220" goal.xr="26.5000" goal.yr="7.5000"/>
+        <agent id="17" start.xr="26.5195" start.yr="7.3056" goal.xr="3.5000" goal.yr="7.5000"/>
+        <agent id="18" start.xr="3.5879" start.yr="9.4595" goal.xr="26.5000" goal.yr="9.5000"/>
+        <agent id="19" start.xr="26.6299" start.yr="9.5673" goal.xr="3.5000" goal.yr="9.5000"/>
+        <agent id="20" start.xr="5.3005" start.yr="1.4974" goal.xr="24.5000" goal.yr="1.5000"/>
+        <agent id="21" start.xr="24.6470" start.yr="1.3976" goal.xr="5.5000" goal.yr="1.5000"/>
+        <agent id="22" start.xr="5.4301" start.yr="3.6482" goal.xr="24.5000" goal.yr="3.5000"/>
+        <agent id="23" start.xr="24.3764" start.yr="3.5270" goal.xr="5.5000" goal.yr="3.5000"/>
+        <agent id="24" start.xr="5.3954" start.yr="5.6870" goal.xr="24.5000" goal.yr="5.5000"/>
+        <agent id="25" start.xr="24.6213" start.yr="5.4792" goal.xr="5.5000" goal.yr="5.5000"/>
+        <agent id="26" start.xr="5.3322" start.yr="7.4280" goal.xr="24.5000" goal.yr="7.5000"/>
+        <agent id="27" start.xr="24.5032" start.yr="7.6731" goal.xr="5.5000" goal.yr="7.5000"/>
+        <agent id="28" start.xr="5.3436" start.yr="9.5205" goal.xr="24.5000" goal.yr="9.5000"/>
+        <agent id="29" start.xr="24.5826" start.yr="9.5190" goal.xr="5.5000" goal.yr="9.5000"/>
+        <agent id="30" start.xr="7.6258" start.yr="1.5161" goal.xr="22.5000" goal.yr="1.5000"/>
+        <agent id="31" start.xr="22.6855" start.yr="1.5413" goal.xr="7.5000" goal.yr="1.5000"/>
+        <agent id="32" start.xr="7.5350" start.yr="3.4780" goal.xr="22.5000" goal.yr="3.5000"/>
+        <agent id="33" start.xr="22.5385" start.yr="3.4540" goal.xr="7.5000" goal.yr="3.5000"/>
+        <agent id="34" start.xr="7.5303" start.yr="5.4161" goal.xr="22.5000" goal.yr="5.5000"/>
+        <agent id="35" start.xr="22.3758" start.yr="5.3747" goal.xr="7.5000" goal.yr="5.5000"/>
+    </agents>
+    <obstacles number="3">
+        <obstacle>
+            <vertex xr="0" yr="0"/>
+            <vertex xr="0" yr="11"/>
+            <vertex xr="30" yr="11"/>
+            <vertex xr="30" yr="0"/>
+        </obstacle>
+        <obstacle>
+            <vertex xr="11" yr="0"/>
+            <vertex xr="19" yr="0"/>
+            <vertex xr="19" yr="5"/>
+            <vertex xr="11" yr="5"/>
+        </obstacle>
+        <obstacle>
+            <vertex xr="11" yr="6"/>
+            <vertex xr="19" yr="6"/>
+            <vertex xr="19" yr="11"/>
+            <vertex xr="11" yr="11"/>
+        </obstacle>
+    </obstacles>
+    <map>
+        <width>30</width>
+        <height>11</height>
+        <cellsize>1</cellsize>
+        <grid>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+            <row>0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0</row>
+        </grid>
+    </map>
+    <algorithm>
+        <searchtype>thetastar</searchtype>
+        <breakingties>0</breakingties>
+        <allowsqueeze>false</allowsqueeze>
+        <cutcorners>false</cutcorners>
+        <hweight>1</hweight>
+        <timestep>0.1</timestep>
+        <delta>0.1</delta>
+    </algorithm>
+</root>

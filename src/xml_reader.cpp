@@ -795,7 +795,10 @@ bool XMLReader::ReadAgents() {
 		}
                 else if (agTypeStr == CNS_AT_ST_RVO) {
 			a = new rvo_agent(id, Point(stx, sty), Point(gx, gy), *map, *options, param);
-		}
+                }
+		else if (agTypeStr == CNS_AT_ST_PIBT_RVO) {
+			a = new pibt_rvo_agent(id, Point(stx, sty), Point(gx, gy), *map, *options, param);
+		}		
 		else {
 			a = new orca_agent(id, Point(stx, sty), Point(gx, gy), *map, *options, param);
 		}

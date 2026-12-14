@@ -1,0 +1,1 @@
+/usr/bin/c++  -std=c++14 -w -O0 -O3 -DNDEBUG -rdynamic CMakeFiles/test_velocity_obstacles.dir/test/test_velocity_obstacles.cpp.o -o test_velocity_obstacles  libma_navigation_lib.a external/tinyxml2/libtinyxml2.a 

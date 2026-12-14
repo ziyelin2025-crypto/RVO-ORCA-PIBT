@@ -14,6 +14,7 @@
 #include "xml_reader.h"
 #include "xml_logger.h"
 #include "mapf_instances_logger.h"
+#include "pibt_rvo_planner.h"
 
 using namespace tinyxml2;
 
@@ -72,6 +73,8 @@ class Mission {
 		Logger *taskLogger;
 		std::unordered_map<int, std::vector<Point>> stepsLog;
 		std::unordered_map<int, std::vector<Point>> goalsLog;
+		// PIBT-RVO 每一步的附加日志：属性名 -> (agent id -> 每一步的值)
+		std::unordered_map<std::string, std::unordered_map<int, std::vector<float>>> pibtLog;
 #endif
 };
 

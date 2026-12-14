@@ -33,9 +33,17 @@ class XMLLogger : public Logger {
 
 		XMLLogger *Clone() const override;
 
+		// 每个 agent 每一步的附加数据（比如优先级、是否继承），在 SetResults 时写成 <step> 的属性。
+		// 可以加多组，每组一个属性名。必须在 SetResults 之前调用。
+		void AddStepSeries(const std::string &attrName, const std::unordered_map<int, std::vector<float>> &values) {
+			stepSeries.emplace_back(attrName, values);
+		}
+
 		static std::string GenerateLogFileName(std::string inpFileName, int agentsNum);
 
 	private:
+		std::vector<std::pair<std::string, std::unordered_map<int, std::vector<float>>>> stepSeries;
+
 		bool CloneInputFile();
 
 		std::string fileName;

@@ -257,10 +257,21 @@ def build(scene, args):
         D = np.linalg.norm(P[:, None, :] - P[None, :, :], axis=-1)
         np.fill_diagonal(D, np.inf)
         colliding = (D < min_dist - 1e-6).any(axis=1)
+        # PIBT-RVO：这一步通过优先级继承决定速度（被别人推）的 agent，日志里 inherited = 1
+        inherited = np.array([float(tr.extras["inherited"][t]) > 0.5 if "inherited" in tr.extras else False
+                              for tr in scene.tracks])
         for i, tr in enumerate(scene.tracks):
             circles[i].center = P[i]
-            circles[i].set_edgecolor("red" if colliding[i] else "k")
-            circles[i].set_linewidth(2.0 if colliding[i] else 0.5)
+            # 边框：碰撞 = 红色（优先显示），继承了优先级 = 绿色，其他 = 黑色细线
+            if colliding[i]:
+                circles[i].set_edgecolor("red")
+                circles[i].set_linewidth(2.0)
+            elif inherited[i]:
+                circles[i].set_edgecolor("limegreen")
+                circles[i].set_linewidth(2.5)
+            else:
+                circles[i].set_edgecolor("k")
+                circles[i].set_linewidth(0.5)
             lo = max(0, t - args.trail)
             trails[i].set_data(tr.pos[lo:t + 1, 0], tr.pos[lo:t + 1, 1])
             artists += [circles[i], trails[i]]
@@ -271,7 +282,7 @@ def build(scene, args):
             artists += OVERLAYS[name](ax, scene, t, state)
         done = sum(np.linalg.norm(tr.pos[t] - tr.goal) < tr.radius for tr in scene.tracks)
         title.set_text(f"{scene.agent_type} | step {t}/{n - 1} | t = {t * scene.timestep:.1f} s | "
-                       f"at goal {done}/{len(scene.tracks)} | colliding {int(colliding.sum())}")
+                       f"at goal {done}/{len(scene.tracks)} | colliding {int(colliding.sum())} | inherited {int(inherited.sum())}")
         artists.append(title)
         return artists
 

@@ -6,6 +6,7 @@
 #include "const.h"
 #include "agent.h"
 #include "rvo_agent.h"
+#include "pibt_rvo_agent.h"
 #import "orca_agent.h"
 #import "orca_diff_drive_agent.h"
 #include "thetastar.h"

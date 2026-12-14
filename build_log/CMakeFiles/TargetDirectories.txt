@@ -1,6 +1,7 @@
 /home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles/ma_navigation_lib.dir
 /home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles/single_test.dir
 /home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles/series_test.dir
+/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles/test_velocity_obstacles.dir
 /home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles/edit_cache.dir
 /home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles/rebuild_cache.dir
 /home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles/list_install_components.dir

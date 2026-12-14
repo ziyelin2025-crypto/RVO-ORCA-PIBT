@@ -133,15 +133,35 @@ Summary Mission::StartMission() {
 		stepsLog.insert({agent->GetID(), std::vector<Point>()});
 		stepsLog[agent->GetID()].push_back({agent->GetPosition()});
 		goalsLog[agent->GetID()].push_back(agent->GetPosition());
+		if (dynamic_cast<pibt_rvo_agent *>(agent) != nullptr) {
+			for (const char *k: {"inherited", "parent", "how", "alpha", "priority"}) {
+				pibtLog[k][agent->GetID()].push_back(k == std::string("parent") || k == std::string("alpha") ? -1.0f : 0.0f);
+			}
+		}
 #endif
 
 	}
+	// PIBT-RVO：所有 agent 都是 pibt-rvo 时，启用集中式规划器。
+	// 它在 UpdatePrefVelocity 之后统一决定所有速度；各 agent 的 ComputeNewVelocity 只统计碰撞。
+	std::vector<pibt_rvo_agent *> pibtAgents;
+	for (auto &agent: agents) {
+		if (auto *pa = dynamic_cast<pibt_rvo_agent *>(agent)) {
+			pibtAgents.push_back(pa);
+		}
+	}
+	bool usePIBTRVO = !pibtAgents.empty() && pibtAgents.size() == agents.size();
+	PIBTRVOPlanner pibtPlanner(pibtAgents);
+
 	bool needToStop, needToStopByTime, needToStopBySteps, needToStopBySpeed;
 	do {
 		AssignNeighbours();
 
 		for (auto &agent: agents) {
 			agent->UpdatePrefVelocity();
+		}
+
+		if (usePIBTRVO) {
+			pibtPlanner.Plan();
 		}
 
 		for (auto &agent: agents) {
@@ -158,6 +178,10 @@ Summary Mission::StartMission() {
 		needToStop = needToStopBySpeed or needToStopByTime or needToStopBySteps;
 
 	} while (!IsFinished() && !needToStop);
+
+	if (usePIBTRVO) {
+		pibtPlanner.PrintStats();
+	}
 
 	auto endpnt = std::chrono::high_resolution_clock::now();
 	size_t res = std::chrono::duration_cast<std::chrono::milliseconds>(endpnt - startpnt).count();
@@ -239,6 +263,11 @@ Summary Mission::StartMission() {
 #if FULL_LOG
 
 bool Mission::SaveLog() {
+	if (auto *xl = dynamic_cast<XMLLogger *>(taskLogger)) {
+		for (const auto &series: pibtLog) {
+			xl->AddStepSeries(series.first, series.second);
+		}
+	}
 	taskLogger->SetResults(stepsLog, goalsLog, resultsLog);
 	taskLogger->SetSummary(missionResult);
 	return taskLogger->GenerateLog() && (stepsCount > 0);
@@ -277,6 +306,13 @@ void Mission::UpdateSate() {
 #if FULL_LOG
 		stepsLog[agent->GetID()].push_back(newPos);
 		goalsLog[agent->GetID()].push_back(agent->GetNext());
+		if (auto *pa = dynamic_cast<pibt_rvo_agent *>(agent)) {
+			pibtLog["inherited"][agent->GetID()].push_back(pa->IsInherited() ? 1.0f : 0.0f);
+			pibtLog["parent"][agent->GetID()].push_back(static_cast<float>(pa->GetParentId()));
+			pibtLog["how"][agent->GetID()].push_back(static_cast<float>(pa->GetHow()));
+			pibtLog["alpha"][agent->GetID()].push_back(pa->GetAlpha());
+			pibtLog["priority"][agent->GetID()].push_back(pa->GetPriority());
+		}
 #endif
 		i++;
 	}

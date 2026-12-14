@@ -75,6 +75,13 @@ void XMLLogger::SetResults(const std::unordered_map<int, std::vector<Point>> &st
 				tmpstep->SetAttribute("next.xr", goalsLog.at(agentPath.first)[i].X());
 				tmpstep->SetAttribute("next.yr", goalsLog.at(agentPath.first)[i].Y());
 
+				for (const auto &series: stepSeries) {
+					auto it = series.second.find(agentPath.first);
+					if (it != series.second.end() && i < it->second.size()) {
+						tmpstep->SetAttribute(series.first.c_str(), it->second[i]);
+					}
+				}
+
 				j++;
 				tmppath->InsertEndChild(tmpstep);
 			}

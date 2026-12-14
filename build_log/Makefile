@@ -201,6 +201,19 @@ series_test/fast:
 .PHONY : series_test/fast
 
 #=============================================================================
+# Target rules for targets named test_velocity_obstacles
+
+# Build rule for target.
+test_velocity_obstacles: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_velocity_obstacles
+.PHONY : test_velocity_obstacles
+
+# fast build rule for target.
+test_velocity_obstacles/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_velocity_obstacles.dir/build.make CMakeFiles/test_velocity_obstacles.dir/build
+.PHONY : test_velocity_obstacles/fast
+
+#=============================================================================
 # Target rules for targets named Experimental
 
 # Build rule for target.
@@ -1262,6 +1275,54 @@ src/orca_diff_drive_agent.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.s
 .PHONY : src/orca_diff_drive_agent.cpp.s
 
+src/pibt_rvo_agent.o: src/pibt_rvo_agent.cpp.o
+.PHONY : src/pibt_rvo_agent.o
+
+# target to build an object file
+src/pibt_rvo_agent.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o
+.PHONY : src/pibt_rvo_agent.cpp.o
+
+src/pibt_rvo_agent.i: src/pibt_rvo_agent.cpp.i
+.PHONY : src/pibt_rvo_agent.i
+
+# target to preprocess a source file
+src/pibt_rvo_agent.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.i
+.PHONY : src/pibt_rvo_agent.cpp.i
+
+src/pibt_rvo_agent.s: src/pibt_rvo_agent.cpp.s
+.PHONY : src/pibt_rvo_agent.s
+
+# target to generate assembly for a file
+src/pibt_rvo_agent.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.s
+.PHONY : src/pibt_rvo_agent.cpp.s
+
+src/pibt_rvo_planner.o: src/pibt_rvo_planner.cpp.o
+.PHONY : src/pibt_rvo_planner.o
+
+# target to build an object file
+src/pibt_rvo_planner.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o
+.PHONY : src/pibt_rvo_planner.cpp.o
+
+src/pibt_rvo_planner.i: src/pibt_rvo_planner.cpp.i
+.PHONY : src/pibt_rvo_planner.i
+
+# target to preprocess a source file
+src/pibt_rvo_planner.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.i
+.PHONY : src/pibt_rvo_planner.cpp.i
+
+src/pibt_rvo_planner.s: src/pibt_rvo_planner.cpp.s
+.PHONY : src/pibt_rvo_planner.s
+
+# target to generate assembly for a file
+src/pibt_rvo_planner.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.s
+.PHONY : src/pibt_rvo_planner.cpp.s
+
 src/rvo_agent.o: src/rvo_agent.cpp.o
 .PHONY : src/rvo_agent.o
 
@@ -1334,6 +1395,30 @@ src/thetastar.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/thetastar.cpp.s
 .PHONY : src/thetastar.cpp.s
 
+src/velocity_obstacles.o: src/velocity_obstacles.cpp.o
+.PHONY : src/velocity_obstacles.o
+
+# target to build an object file
+src/velocity_obstacles.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o
+.PHONY : src/velocity_obstacles.cpp.o
+
+src/velocity_obstacles.i: src/velocity_obstacles.cpp.i
+.PHONY : src/velocity_obstacles.i
+
+# target to preprocess a source file
+src/velocity_obstacles.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.i
+.PHONY : src/velocity_obstacles.cpp.i
+
+src/velocity_obstacles.s: src/velocity_obstacles.cpp.s
+.PHONY : src/velocity_obstacles.s
+
+# target to generate assembly for a file
+src/velocity_obstacles.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.s
+.PHONY : src/velocity_obstacles.cpp.s
+
 src/xml_logger.o: src/xml_logger.cpp.o
 .PHONY : src/xml_logger.o
 
@@ -1382,6 +1467,30 @@ src/xml_reader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ma_navigation_lib.dir/build.make CMakeFiles/ma_navigation_lib.dir/src/xml_reader.cpp.s
 .PHONY : src/xml_reader.cpp.s
 
+test/test_velocity_obstacles.o: test/test_velocity_obstacles.cpp.o
+.PHONY : test/test_velocity_obstacles.o
+
+# target to build an object file
+test/test_velocity_obstacles.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_velocity_obstacles.dir/build.make CMakeFiles/test_velocity_obstacles.dir/test/test_velocity_obstacles.cpp.o
+.PHONY : test/test_velocity_obstacles.cpp.o
+
+test/test_velocity_obstacles.i: test/test_velocity_obstacles.cpp.i
+.PHONY : test/test_velocity_obstacles.i
+
+# target to preprocess a source file
+test/test_velocity_obstacles.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_velocity_obstacles.dir/build.make CMakeFiles/test_velocity_obstacles.dir/test/test_velocity_obstacles.cpp.i
+.PHONY : test/test_velocity_obstacles.cpp.i
+
+test/test_velocity_obstacles.s: test/test_velocity_obstacles.cpp.s
+.PHONY : test/test_velocity_obstacles.s
+
+# target to generate assembly for a file
+test/test_velocity_obstacles.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_velocity_obstacles.dir/build.make CMakeFiles/test_velocity_obstacles.dir/test/test_velocity_obstacles.cpp.s
+.PHONY : test/test_velocity_obstacles.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -1425,6 +1534,7 @@ help:
 	@echo "... ma_navigation_lib"
 	@echo "... series_test"
 	@echo "... single_test"
+	@echo "... test_velocity_obstacles"
 	@echo "... tinyxml2"
 	@echo "... xmltest"
 	@echo "... src/agent.o"
@@ -1511,6 +1621,12 @@ help:
 	@echo "... src/orca_diff_drive_agent.o"
 	@echo "... src/orca_diff_drive_agent.i"
 	@echo "... src/orca_diff_drive_agent.s"
+	@echo "... src/pibt_rvo_agent.o"
+	@echo "... src/pibt_rvo_agent.i"
+	@echo "... src/pibt_rvo_agent.s"
+	@echo "... src/pibt_rvo_planner.o"
+	@echo "... src/pibt_rvo_planner.i"
+	@echo "... src/pibt_rvo_planner.s"
 	@echo "... src/rvo_agent.o"
 	@echo "... src/rvo_agent.i"
 	@echo "... src/rvo_agent.s"
@@ -1520,12 +1636,18 @@ help:
 	@echo "... src/thetastar.o"
 	@echo "... src/thetastar.i"
 	@echo "... src/thetastar.s"
+	@echo "... src/velocity_obstacles.o"
+	@echo "... src/velocity_obstacles.i"
+	@echo "... src/velocity_obstacles.s"
 	@echo "... src/xml_logger.o"
 	@echo "... src/xml_logger.i"
 	@echo "... src/xml_logger.s"
 	@echo "... src/xml_reader.o"
 	@echo "... src/xml_reader.i"
 	@echo "... src/xml_reader.s"
+	@echo "... test/test_velocity_obstacles.o"
+	@echo "... test/test_velocity_obstacles.i"
+	@echo "... test/test_velocity_obstacles.s"
 .PHONY : help
 
 

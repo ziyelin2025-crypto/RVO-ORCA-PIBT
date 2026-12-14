@@ -43,6 +43,8 @@ SET(MA_NAV_LIB_SOURCES
         ${PROJECT_SOURCE_DIR}/src/orca_agent.cpp
         ${PROJECT_SOURCE_DIR}/src/rvo_agent.cpp
 	${PROJECT_SOURCE_DIR}/src/velocity_obstacles.cpp        
+        ${PROJECT_SOURCE_DIR}/src/pibt_rvo_agent.cpp
+        ${PROJECT_SOURCE_DIR}/src/pibt_rvo_planner.cpp
         ${PROJECT_SOURCE_DIR}/src/orca_diff_drive_agent.cpp
         ${PROJECT_SOURCE_DIR}/src/agent_pnr.cpp
         ${PROJECT_SOURCE_DIR}/src/sub_map.cpp
@@ -75,5 +77,5 @@ add_executable(series_test src/experiments/series_test.cpp)
 
 target_link_libraries(single_test ma_navigation_lib tinyxml2)
 target_link_libraries(series_test ma_navigation_lib tinyxml2)
-add_executable(test_velocity_obstacles tests/test_velocity_obstacles.cpp)
+add_executable(test_velocity_obstacles test/test_velocity_obstacles.cpp)
 target_link_libraries(test_velocity_obstacles ma_navigation_lib tinyxml2)

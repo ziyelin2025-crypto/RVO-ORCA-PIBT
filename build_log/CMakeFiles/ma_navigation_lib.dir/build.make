@@ -223,10 +223,52 @@ CMakeFiles/ma_navigation_lib.dir/src/rvo_agent.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ma_navigation_lib.dir/src/rvo_agent.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/susie/summer-projects/ORCA-algorithm/src/rvo_agent.cpp -o CMakeFiles/ma_navigation_lib.dir/src/rvo_agent.cpp.s
 
+CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
+CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o: ../src/velocity_obstacles.cpp
+CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/velocity_obstacles.cpp
+
+CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/susie/summer-projects/ORCA-algorithm/src/velocity_obstacles.cpp > CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.i
+
+CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/susie/summer-projects/ORCA-algorithm/src/velocity_obstacles.cpp -o CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.s
+
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o: ../src/pibt_rvo_agent.cpp
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/pibt_rvo_agent.cpp
+
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/susie/summer-projects/ORCA-algorithm/src/pibt_rvo_agent.cpp > CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.i
+
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/susie/summer-projects/ORCA-algorithm/src/pibt_rvo_agent.cpp -o CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.s
+
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o: ../src/pibt_rvo_planner.cpp
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/pibt_rvo_planner.cpp
+
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/susie/summer-projects/ORCA-algorithm/src/pibt_rvo_planner.cpp > CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.i
+
+CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/susie/summer-projects/ORCA-algorithm/src/pibt_rvo_planner.cpp -o CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.s
+
 CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o: ../src/orca_diff_drive_agent.cpp
 CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/orca_diff_drive_agent.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.i: cmake_force
@@ -240,7 +282,7 @@ CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o: ../src/agent_pnr.cpp
 CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/agent_pnr.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.i: cmake_force
@@ -254,7 +296,7 @@ CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o: ../src/sub_map.cpp
 CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/sub_map.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.i: cmake_force
@@ -268,7 +310,7 @@ CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.o: ../src/mapf_instances_logger.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf_instances_logger.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.i: cmake_force
@@ -282,7 +324,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf_instances_logger.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.o: ../src/mapf/push_and_rotate.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/push_and_rotate.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.i: cmake_force
@@ -296,7 +338,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/push_and_rotate.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.o: ../src/mapf/mapf_actor_set.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/mapf_actor_set.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.i: cmake_force
@@ -310,7 +352,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor_set.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.o: ../src/mapf/mapf_actor.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/mapf_actor.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.i: cmake_force
@@ -324,7 +366,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/mapf_actor.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.o: ../src/mapf/isearch.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/isearch.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.i: cmake_force
@@ -338,7 +380,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/isearch.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.o: ../src/mapf/astar.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/astar.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.i: cmake_force
@@ -352,7 +394,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/astar.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.o: ../src/mapf/search_queue.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/search_queue.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.i: cmake_force
@@ -366,7 +408,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/search_queue.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.o: ../src/mapf/constraints.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/constraints.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.i: cmake_force
@@ -380,7 +422,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/constraints.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.o: ../src/mapf/conflict_avoidance_table.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/conflict_avoidance_table.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.i: cmake_force
@@ -394,7 +436,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_avoidance_table.cpp.s: cmake_
 CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.o: ../src/mapf/cbs.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/cbs.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.i: cmake_force
@@ -408,7 +450,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/cbs.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.o: ../src/mapf/conflict_set.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/conflict_set.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.i: cmake_force
@@ -422,7 +464,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/conflict_set.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.o: ../src/mapf/mdd.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/mdd.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.i: cmake_force
@@ -436,7 +478,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/mdd.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.o: ../src/mapf/focal_search.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/focal_search.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.i: cmake_force
@@ -450,7 +492,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/focal_search.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.o: ../src/mapf/scipp.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/scipp.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.i: cmake_force
@@ -464,7 +506,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/scipp.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.o: ../src/mapf/sipp.cpp
 CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/mapf/sipp.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.i: cmake_force
@@ -478,7 +520,7 @@ CMakeFiles/ma_navigation_lib.dir/src/mapf/sipp.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.o: ../src/agent_pnr_ecbs.cpp
 CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/agent_pnr_ecbs.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.i: cmake_force
@@ -492,7 +534,7 @@ CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.s: cmake_force
 CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o: CMakeFiles/ma_navigation_lib.dir/flags.make
 CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o: ../src/agent_returning.cpp
 CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o: CMakeFiles/ma_navigation_lib.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o -MF CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o.d -o CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o -c /home/susie/summer-projects/ORCA-algorithm/src/agent_returning.cpp
 
 CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.i: cmake_force
@@ -516,6 +558,9 @@ ma_navigation_lib_OBJECTS = \
 "CMakeFiles/ma_navigation_lib.dir/src/direct_planner.cpp.o" \
 "CMakeFiles/ma_navigation_lib.dir/src/orca_agent.cpp.o" \
 "CMakeFiles/ma_navigation_lib.dir/src/rvo_agent.cpp.o" \
+"CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o" \
+"CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o" \
+"CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o" \
 "CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o" \
 "CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o" \
 "CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o" \
@@ -551,6 +596,9 @@ libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/environment_options
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/direct_planner.cpp.o
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/orca_agent.cpp.o
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/rvo_agent.cpp.o
+libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/velocity_obstacles.cpp.o
+libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_agent.cpp.o
+libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/pibt_rvo_planner.cpp.o
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/orca_diff_drive_agent.cpp.o
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/agent_pnr.cpp.o
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/sub_map.cpp.o
@@ -573,7 +621,7 @@ libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/agent_pnr_ecbs.cpp.
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/src/agent_returning.cpp.o
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/build.make
 libma_navigation_lib.a: CMakeFiles/ma_navigation_lib.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Linking CXX static library libma_navigation_lib.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/susie/summer-projects/ORCA-algorithm/build_log/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Linking CXX static library libma_navigation_lib.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/ma_navigation_lib.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ma_navigation_lib.dir/link.txt --verbose=$(VERBOSE)
 
